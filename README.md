@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 [![x-cmd/install — ollama Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/ollama.svg)](https://x-cmd.com/install/ollama)
 
@@ -32,28 +32,28 @@ Total: **590,265** lines of code across **1366** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.40.19` (2026-11-26)
-- **Last commit**: 2026-11-27
+- **Latest**: `v0.40.20-rc0` (2026-11-26)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 188,351 · **Forks**: 19,251 · **Open issues**: 11,712 · **Contributors**: 620
+- **Stars**: 188,445 · **Forks**: 19,270 · **Open issues**: 11,722 · **Contributors**: 620
 
 ## Totals (cumulative)
 
-- **Releases**: 277 · **Merged PRs**: 3830 · **Open PRs**: 2116 · **Closed issues**: 9014 · **Open issues**: 2698 · **Commits**: 6022
+- **Releases**: 278 · **Merged PRs**: 3831 · **Open PRs**: 2129 · **Closed issues**: 9015 · **Open issues**: 2707 · **Commits**: 6023
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 6 | 53 | 291 | 64 | 129 | 58 |
-| last60d | 2026-09-29 | 20 | 164 | 608 | 167 | 240 | 190 |
-| 90d | 2026-08-30 | 28 | 244 | 822 | 266 | 338 | 296 |
-| last180d | 2026-06-01 | 60 | 494 | 1329 | 701 | 637 | 579 |
-| 360d | 2025-12-03 | 100 | 1027 | 1850 | 1730 | 1198 | 1144 |
-| last720d | 2024-12-08 | 100 | 1975 | 2071 | 4624 | 1980 | 2313 |
+| 30d | 2026-10-30 | 7 | 50 | 296 | 64 | 131 | 0 |
+| last60d | 2026-09-30 | 20 | 163 | 617 | 167 | 244 | 0 |
+| 90d | 2026-08-31 | 29 | 242 | 827 | 265 | 346 | 0 |
+| last180d | 2026-06-02 | 61 | 484 | 1340 | 689 | 642 | 0 |
+| 360d | 2025-12-04 | 100 | 1025 | 1862 | 1724 | 1205 | 0 |
+| last720d | 2024-12-09 | 100 | 1972 | 2084 | 4614 | 1988 | 2312 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for ollama lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:20:39Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:05:33Z._
