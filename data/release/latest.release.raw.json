@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 23242,
       "digest": "sha256:5c69e6e4c9452e3b0f9d8b639a26220638b5eadfc367e178bb2694a50086af5f",
-      "download_count": 20790,
+      "download_count": 38808,
       "created_at": "2026-11-27T21:03:21Z",
       "updated_at": "2026-11-27T21:03:21Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/install.ps1"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15993,
       "digest": "sha256:17659c2456c9e65a3b11056b76da51774911cb822f47bf44f7f3ecc0c40528a8",
-      "download_count": 40162,
+      "download_count": 73298,
       "created_at": "2026-11-27T21:03:22Z",
       "updated_at": "2026-11-27T21:03:22Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/install.sh"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 189225505,
       "digest": "sha256:c335802128e9ac33fc0599fa9da661c3d44fbe0dc0176bb6a2f4134386205942",
-      "download_count": 2664,
+      "download_count": 5033,
       "created_at": "2026-11-27T21:03:13Z",
       "updated_at": "2026-11-27T21:03:21Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-darwin.tgz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 232385746,
       "digest": "sha256:86ece905ada3d389e182426a77ac7dc4311c654ce578810be1a7fdfa9b9a3ef0",
-      "download_count": 248249,
+      "download_count": 436850,
       "created_at": "2026-11-27T21:03:08Z",
       "updated_at": "2026-11-27T21:03:16Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/Ollama-darwin.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1135312665,
       "digest": "sha256:e34f43c3444f4330288b804194c4b568f0c8d112f7e5f44f3edda11350f7b6a0",
-      "download_count": 318,
+      "download_count": 396,
       "created_at": "2026-11-27T21:03:14Z",
       "updated_at": "2026-11-27T21:03:46Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-amd64-mlx.tar.zst"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1059538173,
       "digest": "sha256:a0441f39adf2c4da3e9513ee8f24e088fdcbc6236eef715e5db0fc2c5ba59985",
-      "download_count": 3165,
+      "download_count": 5582,
       "created_at": "2026-11-27T21:03:15Z",
       "updated_at": "2026-11-27T21:03:53Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-amd64-rocm.tar.zst"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1649689331,
       "digest": "sha256:8eb99f9dd91c82f4c51a2c891415bfbdf07bd43f627d82514c47dfd613d2070f",
-      "download_count": 41581,
+      "download_count": 75273,
       "created_at": "2026-11-27T21:03:16Z",
       "updated_at": "2026-11-27T21:04:18Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-amd64.tar.zst"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 287936780,
       "digest": "sha256:4d636b32a7a40d72314696be8688c1e4bbd25b747ff8ef006d4b4b55ae17512a",
-      "download_count": 196,
+      "download_count": 317,
       "created_at": "2026-11-27T21:03:17Z",
       "updated_at": "2026-11-27T21:03:29Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-arm64-jetpack6.tar.zst"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1705316386,
       "digest": "sha256:29e1dd8826628d73c49655b497c70cb3f3c40f7d0d43ca8f8a150a4e6e4dbc72",
-      "download_count": 4692,
+      "download_count": 8118,
       "created_at": "2026-11-27T21:03:18Z",
       "updated_at": "2026-11-27T21:04:20Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-arm64.tar.zst"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 924789644,
       "digest": "sha256:0cce8da5a7727f70d6fba97ab099f4c14d7b2dda0d1c08dd6126443fb44d0e19",
-      "download_count": 494,
+      "download_count": 667,
       "created_at": "2026-11-27T21:03:09Z",
       "updated_at": "2026-11-27T21:03:41Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-windows-amd64-mlx.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 266561816,
       "digest": "sha256:135c1538d578c7abb5042e7392f1ce98fbed77cdfaf74a8e586d25bd05806349",
-      "download_count": 921,
+      "download_count": 1398,
       "created_at": "2026-11-27T21:03:10Z",
       "updated_at": "2026-11-27T21:03:20Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-windows-amd64-rocm.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1718318809,
       "digest": "sha256:0114b9f103d783b96f14390cf7f11d0fa360040b3ee9941f370fdee503cca308",
-      "download_count": 20322,
+      "download_count": 35808,
       "created_at": "2026-11-27T21:03:11Z",
       "updated_at": "2026-11-27T21:04:24Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-windows-amd64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 404875478,
       "digest": "sha256:8f082879da3dca04b04941f4a1f949a1f5ac760bd4ee94461bae42947492c491",
-      "download_count": 531,
+      "download_count": 1008,
       "created_at": "2026-11-27T21:03:12Z",
       "updated_at": "2026-11-27T21:03:28Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-windows-arm64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 233223838,
       "digest": "sha256:c938989f515977d56e8b4000573c9643b02aa0e8961f7c76c9c82e6aa7213bbf",
-      "download_count": 7453,
+      "download_count": 13935,
       "created_at": "2026-11-27T21:03:20Z",
       "updated_at": "2026-11-27T21:03:29Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/Ollama.dmg"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1953925384,
       "digest": "sha256:8b5714e2516809bd8b95d136d42846df2d98b87df514cd5508eb69b5e5f43143",
-      "download_count": 284072,
+      "download_count": 508435,
       "created_at": "2026-11-27T21:03:19Z",
       "updated_at": "2026-11-27T21:04:43Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/OllamaSetup.exe"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 1368,
       "digest": "sha256:9f41f175fc86149112000b8d02c94beb2cb967cfb535880034dd2597ab8e96aa",
-      "download_count": 3835,
+      "download_count": 6791,
       "created_at": "2026-11-27T21:04:44Z",
       "updated_at": "2026-11-27T21:04:44Z",
       "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.40.19/sha256sum.txt"
