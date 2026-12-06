@@ -32,28 +32,28 @@ Total: **612,414** lines of code across **1471** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.40.21` (2026-12-04)
+- **Latest**: `v0.40.22-rc0` (2026-12-04)
 - **Last commit**: 2026-12-04
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 189,171 · **Forks**: 19,407 · **Open issues**: 11,768 · **Contributors**: 622
+- **Stars**: 189,300 · **Forks**: 19,429 · **Open issues**: 11,778 · **Contributors**: 622
 
 ## Totals (cumulative)
 
-- **Releases**: 279 · **Merged PRs**: 3858 · **Open PRs**: 2235 · **Closed issues**: 9039 · **Open issues**: 2729 · **Commits**: 6068
+- **Releases**: 280 · **Merged PRs**: 3858 · **Open PRs**: 2249 · **Closed issues**: 9039 · **Open issues**: 2739 · **Commits**: 6068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 6 | 62 | 348 | 57 | 138 | 79 |
-| last60d | 2026-10-06 | 21 | 169 | 693 | 170 | 253 | 203 |
-| 90d | 2026-09-06 | 28 | 256 | 900 | 261 | 355 | 309 |
-| last180d | 2026-06-08 | 56 | 485 | 1409 | 634 | 642 | 576 |
-| 360d | 2025-12-10 | 100 | 1041 | 1962 | 1706 | 1220 | 1162 |
-| last720d | 2024-12-15 | 100 | 1982 | 2184 | 4592 | 2006 | 2332 |
+| 30d | 2026-11-06 | 7 | 56 | 341 | 55 | 146 | 79 |
+| last60d | 2026-10-07 | 22 | 165 | 697 | 162 | 260 | 203 |
+| 90d | 2026-09-07 | 29 | 255 | 905 | 254 | 364 | 309 |
+| last180d | 2026-06-09 | 57 | 484 | 1419 | 624 | 646 | 576 |
+| 360d | 2025-12-11 | 100 | 1034 | 1975 | 1700 | 1228 | 1162 |
+| last720d | 2024-12-16 | 100 | 1980 | 2198 | 4588 | 2015 | 2331 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for ollama lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:10:44Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:55:40Z._
