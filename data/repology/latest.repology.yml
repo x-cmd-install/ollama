@@ -1,62 +1,56 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-rocm
-  visiblename: ollama-rocm
-  version: 0.40.21
-  origversion: 0.40.21-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs) with ROCm
-  licenses:
-    - MIT
-- repo: manjaro_unstable
+- repo: manjaro_stable
   subrepo: extra
   srcname: ollama
   binname: ollama-vulkan
   visiblename: ollama-vulkan
-  version: 0.40.21
-  origversion: 0.40.21-1
+  version: 0.40.22
+  origversion: 0.40.22-2
   status: outdated
   summary: Create, run and share large language models (LLMs) with Vulkan
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: ollama-vulkan
-  visiblename: ollama
-  version: 0.21.1
-  origversion: null
-  status: outdated
-  summary: Get up and running with large language models locally, using Vulkan for generic GPU acceleration
-  maintainers:
-    - 7rat13@gmail.com
-    - pavol@rusnak.io
-  licenses:
-    - MIT
-- repo: scoop
-  subrepo: extras
-  binname: ollama-full
-  visiblename: ollama-full
-  version: 0.40.22
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
-- repo: scoop
-  subrepo: main
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: ollama
   binname: ollama
   visiblename: ollama
   version: 0.40.22
-  origversion: null
-  status: newest
+  origversion: 0.40.22-2
+  status: outdated
+  summary: Create, run and share large language models (LLMs)
   licenses:
     - MIT
-- repo: chromebrew
+- repo: manjaro_stable
+  subrepo: extra
   srcname: ollama
-  visiblename: ollama
-  version: 0.40.21
-  origversion: null
+  binname: ollama-docs
+  visiblename: ollama-docs
+  version: 0.40.22
+  origversion: 0.40.22-2
   status: outdated
-  summary: Get up and running with large language models.
+  summary: Documentation for Ollama
+  licenses:
+    - MIT
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-rocm
+  visiblename: ollama-rocm
+  version: 0.40.22
+  origversion: 0.40.22-2
+  status: outdated
+  summary: Create, run and share large language models (LLMs) with ROCm
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-docs
+  visiblename: ollama-docs
+  version: 0.40.22
+  origversion: 0.40.22-2
+  status: outdated
+  summary: Documentation for Ollama
   licenses:
     - MIT
 - repo: manjaro_testing
@@ -64,9 +58,64 @@
   srcname: ollama
   binname: ollama
   visiblename: ollama
-  version: 0.40.21
-  origversion: 0.40.21-1
+  version: 0.40.22
+  origversion: 0.40.22-2
   status: outdated
+  summary: Create, run and share large language models (LLMs)
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-rocm
+  visiblename: ollama-rocm
+  version: 0.40.22
+  origversion: 0.40.22-2
+  status: outdated
+  summary: Create, run and share large language models (LLMs) with ROCm
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-cuda
+  visiblename: ollama-cuda
+  version: 0.40.22
+  origversion: 0.40.22-2
+  status: outdated
+  summary: Create, run and share large language models (LLMs) with CUDA
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-vulkan
+  visiblename: ollama-vulkan
+  version: 0.40.22
+  origversion: 0.40.22-2
+  status: outdated
+  summary: Create, run and share large language models (LLMs) with Vulkan
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-vulkan
+  visiblename: ollama-vulkan
+  version: 0.40.23
+  origversion: 0.40.23-1
+  status: newest
+  summary: Create, run and share large language models (LLMs) with Vulkan
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ollama
+  binname: ollama
+  visiblename: ollama
+  version: 0.40.23
+  origversion: 0.40.23-1
+  status: newest
   summary: Create, run and share large language models (LLMs)
   licenses:
     - MIT
@@ -75,9 +124,54 @@
   srcname: ollama
   binname: ollama-cuda
   visiblename: ollama-cuda
-  version: 0.40.21
-  origversion: 0.40.21-1
+  version: 0.40.23
+  origversion: 0.40.23-1
+  status: newest
+  summary: Create, run and share large language models (LLMs) with CUDA
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-docs
+  visiblename: ollama-docs
+  version: 0.40.23
+  origversion: 0.40.23-1
+  status: newest
+  summary: Documentation for Ollama
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-rocm
+  visiblename: ollama-rocm
+  version: 0.40.23
+  origversion: 0.40.23-1
+  status: newest
+  summary: Create, run and share large language models (LLMs) with ROCm
+  licenses:
+    - MIT
+- repo: ravenports
+  srcname: ollama
+  binname: ollama
+  visiblename: ollama
+  version: 0.40.22
+  origversion: null
   status: outdated
+  summary: Create, run and share large language models (LLMs)
+  maintainers:
+    - kraileth@elderlinux.org
+  categories:
+    - misc
+- repo: arch
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-cuda
+  visiblename: ollama-cuda
+  version: 0.40.23
+  origversion: 0.40.23-1
+  status: newest
   summary: Create, run and share large language models (LLMs) with CUDA
   licenses:
     - MIT
@@ -159,6 +253,18 @@
     - m@milesalan.com
   licenses:
     - MIT
+- repo: aur
+  srcname: ollama-git
+  binname: ollama-cuda-git
+  visiblename: ollama-cuda-git
+  version: 0.30.4rc0.r1.gad8cda255d97
+  origversion: 0.30.4rc0.r1.gad8cda255d97-2
+  status: rolling
+  summary: Create, run and share large language models (LLMs) with CUDA
+  maintainers:
+    - alerque@aur
+  licenses:
+    - MIT
 - repo: alt_p11
   srcname: ollama
   binnames:
@@ -170,8 +276,8 @@
     - ollama-vulkan
     - ollama-vulkan-debuginfo
   visiblename: ollama
-  version: 0.40.15
-  origversion: 0.40.15-alt1
+  version: 0.40.21
+  origversion: 0.40.21-alt1
   status: outdated
   summary: Get up and running with large language models
   maintainers:
@@ -204,10 +310,21 @@
 - repo: arch
   subrepo: extra
   srcname: ollama
+  binname: ollama-vulkan
+  visiblename: ollama-vulkan
+  version: 0.40.23
+  origversion: 0.40.23-1
+  status: newest
+  summary: Create, run and share large language models (LLMs) with Vulkan
+  licenses:
+    - MIT
+- repo: arch
+  subrepo: extra
+  srcname: ollama
   binname: ollama-docs
   visiblename: ollama-docs
-  version: 0.40.22
-  origversion: 0.40.22-1
+  version: 0.40.23
+  origversion: 0.40.23-1
   status: newest
   summary: Documentation for Ollama
   licenses:
@@ -217,8 +334,8 @@
   srcname: ollama
   binname: ollama-rocm
   visiblename: ollama-rocm
-  version: 0.40.22
-  origversion: 0.40.22-1
+  version: 0.40.23
+  origversion: 0.40.23-1
   status: newest
   summary: Create, run and share large language models (LLMs) with ROCm
   licenses:
@@ -226,42 +343,20 @@
 - repo: arch
   subrepo: extra
   srcname: ollama
-  binname: ollama-vulkan
-  visiblename: ollama-vulkan
-  version: 0.40.22
-  origversion: 0.40.22-1
-  status: newest
-  summary: Create, run and share large language models (LLMs) with Vulkan
-  licenses:
-    - MIT
-- repo: arch
-  subrepo: extra
-  srcname: ollama
   binname: ollama
   visiblename: ollama
-  version: 0.40.22
-  origversion: 0.40.22-1
+  version: 0.40.23
+  origversion: 0.40.23-1
   status: newest
   summary: Create, run and share large language models (LLMs)
-  licenses:
-    - MIT
-- repo: arch
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-cuda
-  visiblename: ollama-cuda
-  version: 0.40.22
-  origversion: 0.40.22-1
-  status: newest
-  summary: Create, run and share large language models (LLMs) with CUDA
   licenses:
     - MIT
 - repo: aur
   srcname: ollama-bin
   binname: ollama-bin
   visiblename: ollama-bin
-  version: 0.40.22
-  origversion: 0.40.22-1
+  version: 0.40.23
+  origversion: 0.40.23-1
   status: newest
   summary: Create, run and share large language models (LLMs)
   maintainers:
@@ -273,8 +368,8 @@
   srcname: ollama-bin
   binname: ollama-cuda12-bin
   visiblename: ollama-cuda12-bin
-  version: 0.40.22
-  origversion: 0.40.22-1
+  version: 0.40.23
+  origversion: 0.40.23-1
   status: newest
   summary: Create, run and share large language models (LLMs) with CUDA 12
   maintainers:
@@ -286,8 +381,8 @@
   srcname: ollama-bin
   binname: ollama-cuda13-bin
   visiblename: ollama-cuda13-bin
-  version: 0.40.22
-  origversion: 0.40.22-1
+  version: 0.40.23
+  origversion: 0.40.23-1
   status: newest
   summary: Create, run and share large language models (LLMs) with CUDA 13
   maintainers:
@@ -299,8 +394,8 @@
   srcname: ollama-bin
   binname: ollama-vulkan-bin
   visiblename: ollama-vulkan-bin
-  version: 0.40.22
-  origversion: 0.40.22-1
+  version: 0.40.23
+  origversion: 0.40.23-1
   status: newest
   summary: Create, run and share large language models (LLMs) with Vulkan
   maintainers:
@@ -328,18 +423,6 @@
   origversion: 0.30.4rc0.r1.gad8cda255d97-2
   status: rolling
   summary: Create, run and share large language models (LLMs) with ROCm
-  maintainers:
-    - alerque@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: ollama-git
-  binname: ollama-cuda-git
-  visiblename: ollama-cuda-git
-  version: 0.30.4rc0.r1.gad8cda255d97
-  origversion: 0.30.4rc0.r1.gad8cda255d97-2
-  status: rolling
-  summary: Create, run and share large language models (LLMs) with CUDA
   maintainers:
     - alerque@aur
   licenses:
@@ -383,10 +466,19 @@
 - repo: chocolatey
   binname: Ollama
   visiblename: Ollama Large Language Models
-  version: 0.40.21
+  version: 0.40.22
   origversion: null
   status: outdated
   summary: Effortlessly run large language models locally with Ollama.
+- repo: chromebrew
+  srcname: ollama
+  visiblename: ollama
+  version: 0.40.22
+  origversion: null
+  status: outdated
+  summary: Get up and running with large language models.
+  licenses:
+    - MIT
 - repo: exherbo
   subrepo: heirecka
   srcname: machine-learning/ollama
@@ -437,13 +529,24 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND Unlicense
   categories:
     - Unspecified
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: ollama
+  binname: ollama-cuda
+  visiblename: ollama-cuda
+  version: 0.40.22
+  origversion: 0.40.22-2
+  status: outdated
+  summary: Create, run and share large language models (LLMs) with CUDA
+  licenses:
+    - MIT
 - repo: freebsd
   srcname: misc/ollama
   binname: ollama
   visiblename: misc/ollama
   version: 0.40.22
   origversion: null
-  status: newest
+  status: outdated
   summary: Run text/image LLMs and programming APIs locally and in the cloud
   maintainers:
     - yuri@freebsd.org
@@ -452,7 +555,7 @@
 - repo: gentoo
   srcname: sci-ml/ollama
   visiblename: sci-ml/ollama
-  version: 0.40.22
+  version: 0.40.23
   origversion: null
   status: newest
   summary: Get up and running with Llama 3, Mistral, Gemma, and other language models
@@ -465,7 +568,7 @@
 - repo: homebrew
   srcname: ollama
   visiblename: ollama
-  version: 0.40.22
+  version: 0.40.23
   origversion: null
   status: newest
   summary: Create, run, and share large language models (LLMs)
@@ -476,28 +579,6 @@
   origversion: null
   status: rolling
   summary: Create, run, and share large language models (LLMs)
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama
-  visiblename: ollama
-  version: 0.40.21
-  origversion: 0.40.21-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs)
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-docs
-  visiblename: ollama-docs
-  version: 0.40.21
-  origversion: 0.40.21-1
-  status: outdated
-  summary: Documentation for Ollama
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: sci-ml/ollama
   visiblename: sci-ml/ollama
@@ -514,7 +595,7 @@
 - repo: liguros_develop
   srcname: sci-ml/ollama
   visiblename: sci-ml/ollama
-  version: 0.40.22
+  version: 0.40.23
   origversion: null
   status: newest
   summary: Get up and running with Llama 3, Mistral, Gemma, and other language models
@@ -540,105 +621,6 @@
     - MIT
   categories:
     - llm
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama
-  visiblename: ollama
-  version: 0.40.16
-  origversion: 0.40.16-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs)
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-vulkan
-  visiblename: ollama-vulkan
-  version: 0.40.16
-  origversion: 0.40.16-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs) with Vulkan
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-rocm
-  visiblename: ollama-rocm
-  version: 0.40.16
-  origversion: 0.40.16-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs) with ROCm
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-docs
-  visiblename: ollama-docs
-  version: 0.40.16
-  origversion: 0.40.16-1
-  status: outdated
-  summary: Documentation for Ollama
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-cuda
-  visiblename: ollama-cuda
-  version: 0.40.16
-  origversion: 0.40.16-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs) with CUDA
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-vulkan
-  visiblename: ollama-vulkan
-  version: 0.40.21
-  origversion: 0.40.21-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs) with Vulkan
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-rocm
-  visiblename: ollama-rocm
-  version: 0.40.21
-  origversion: 0.40.21-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs) with ROCm
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-docs
-  visiblename: ollama-docs
-  version: 0.40.21
-  origversion: 0.40.21-1
-  status: outdated
-  summary: Documentation for Ollama
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ollama
-  binname: ollama-cuda
-  visiblename: ollama-cuda
-  version: 0.40.21
-  origversion: 0.40.21-1
-  status: outdated
-  summary: Create, run and share large language models (LLMs) with CUDA
-  licenses:
-    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-ollama
   binname: mingw-w64-clang-x86_64-ollama
@@ -717,6 +699,18 @@
     - pavol@rusnak.io
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: ollama-vulkan
+  visiblename: ollama
+  version: 0.21.1
+  origversion: null
+  status: outdated
+  summary: Get up and running with large language models locally, using Vulkan for generic GPU acceleration
+  maintainers:
+    - 7rat13@gmail.com
+    - pavol@rusnak.io
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: ollama
   visiblename: ollama
@@ -830,7 +824,7 @@
 - repo: nix_unstable
   srcname: ollama
   visiblename: ollama
-  version: 0.40.21
+  version: 0.40.22
   origversion: null
   status: outdated
   summary: Get up and running with large language models locally
@@ -841,7 +835,7 @@
 - repo: nix_unstable
   srcname: ollama-cpu
   visiblename: ollama
-  version: 0.40.21
+  version: 0.40.22
   origversion: null
   status: outdated
   summary: Get up and running with large language models locally
@@ -852,7 +846,7 @@
 - repo: nix_unstable
   srcname: ollama-cuda
   visiblename: ollama
-  version: 0.40.21
+  version: 0.40.22
   origversion: null
   status: outdated
   summary: Get up and running with large language models locally, using CUDA for NVIDIA GPU acceleration
@@ -863,7 +857,7 @@
 - repo: nix_unstable
   srcname: ollama-rocm
   visiblename: ollama
-  version: 0.40.21
+  version: 0.40.22
   origversion: null
   status: outdated
   summary: Get up and running with large language models locally, using ROCm for AMD GPU acceleration
@@ -874,7 +868,7 @@
 - repo: nix_unstable
   srcname: ollama-vulkan
   visiblename: ollama
-  version: 0.40.21
+  version: 0.40.22
   origversion: null
   status: outdated
   summary: Get up and running with large language models locally, using Vulkan for generic GPU acceleration
@@ -901,7 +895,7 @@
   visiblename: ollama
   version: 0.40.22
   origversion: 0.40.22-1
-  status: newest
+  status: outdated
   summary: Tool for running AI models on-premise
   maintainers:
     - bero@lindev.ch
@@ -917,8 +911,8 @@
     - ollama-debuginfo
     - ollama-debugsource
   visiblename: ollama
-  version: 0.40.21
-  origversion: 0.40.21-1.1
+  version: 0.40.22
+  origversion: 0.40.22-1.1
   status: outdated
   summary: Tool for running AI models on-premise
   licenses:
@@ -929,24 +923,12 @@
   srcname: ollama-bin
   binname: ollama-bin
   visiblename: ollama-bin
-  version: 0.40.18
-  origversion: 0.40.18-1
+  version: 0.40.22
+  origversion: 0.40.22-1
   status: outdated
   summary: Get up and running with large language models
   maintainers:
     - balian1belin@yandex.ru
-- repo: ravenports
-  srcname: ollama
-  binname: ollama
-  visiblename: ollama
-  version: 0.40.22
-  origversion: null
-  status: newest
-  summary: Create, run and share large language models (LLMs)
-  maintainers:
-    - kraileth@elderlinux.org
-  categories:
-    - misc
 - repo: rosa_13
   subrepo: contrib/release
   srcname: ollama
@@ -966,10 +948,28 @@
   categories:
     - Development/Other
 - repo: scoop
+  subrepo: main
+  binname: ollama
+  visiblename: ollama
+  version: 0.40.23
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: scoop
+  subrepo: extras
+  binname: ollama-full
+  visiblename: ollama-full
+  version: 0.40.23
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: scoop
   subrepo: versions
   binname: ollama-rocm
   visiblename: ollama-rocm
-  version: 0.40.22
+  version: 0.40.23
   origversion: null
   status: newest
   licenses:
@@ -979,7 +979,7 @@
   visiblename: misc/ollama
   version: 0.40.22
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - lin.ruohshoei+sbo@gmail.com
   categories:
@@ -999,7 +999,7 @@
   srcname: ollama
   binname: ollama
   visiblename: ollama
-  version: 0.40.22
+  version: 0.40.23
   origversion: null
   status: newest
   summary: Get up and running with large language models
