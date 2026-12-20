@@ -14,11 +14,11 @@ x install ollama
 
 ## 代码洞察
 
-合计: **651,786** 行代码（覆盖前 5 种语言、共 **1665** 个文件）。
+合计: **652,677** 行代码（覆盖前 5 种语言、共 **1667** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 410,579 | 23,240 | 40,490 | 1473 |
+| Go | 411,470 | 23,269 | 40,526 | 1475 |
 | Json | 143,754 | 0 | 4 | 41 |
 | CHeader | 56,654 | 2,118 | 15,462 | 43 |
 | Tsx | 16,109 | 275 | 1,109 | 58 |
@@ -32,49 +32,49 @@ x install ollama
 
 ## 发布
 
-- **最新版本**: `v0.40.24` (2026-12-17)
+- **最新版本**: `v0.40.25` (2026-12-19)
 - **最近提交**: 2026-12-19
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 190,665 · **Fork**: 19,703 · **开放 issue**: 11,884 · **贡献者**: 633
+- **Star**: 190,788 · **Fork**: 19,723 · **开放 issue**: 11,886 · **贡献者**: 633
 
 ## 累计统计
 
-- **发布数**: 282 · **已合并 PR**: 3962 · **开放 PR**: 2438 · **已关闭 issue**: 9077 · **开放 issue**: 2807 · **提交数**: 6181
+- **发布数**: 283 · **已合并 PR**: 3963 · **开放 PR**: 2452 · **已关闭 issue**: 9080 · **开放 issue**: 2806 · **提交数**: 6182
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 7 | 137 | 457 | 54 | 194 | 160 |
-| last60d | 2026-10-20 | 17 | 216 | 748 | 144 | 286 | 239 |
-| 90d | 2026-09-20 | 28 | 315 | 1015 | 241 | 385 | 359 |
-| last180d | 2026-06-22 | 56 | 567 | 1568 | 586 | 690 | 661 |
-| 360d | 2025-12-24 | 100 | 1110 | 2147 | 1686 | 1281 | 1228 |
-| last720d | 2024-12-29 | 100 | 2066 | 2383 | 4543 | 2067 | 2422 |
+| 30d | 2026-11-20 | 8 | 133 | 463 | 54 | 191 | 161 |
+| last60d | 2026-10-21 | 18 | 210 | 755 | 142 | 284 | 240 |
+| 90d | 2026-09-21 | 29 | 314 | 1023 | 239 | 385 | 360 |
+| last180d | 2026-06-23 | 57 | 564 | 1582 | 585 | 688 | 662 |
+| 360d | 2025-12-25 | 100 | 1111 | 2160 | 1688 | 1281 | 1229 |
+| last720d | 2024-12-30 | 100 | 2067 | 2397 | 4544 | 2065 | 2419 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [install.ps1](https://github.com/ollama/ollama/releases/download/v0.40.24/install.ps1) | 22.7 KiB | `other` |
-| [install.sh](https://github.com/ollama/ollama/releases/download/v0.40.24/install.sh) | 15.6 KiB | `other` |
-| [ollama-darwin.tgz](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-darwin.tgz) | 186.0 MiB | `native/darwin/x64` |
-| [Ollama-darwin.zip](https://github.com/ollama/ollama/releases/download/v0.40.24/Ollama-darwin.zip) | 227.2 MiB | `native/darwin/x64` |
-| [ollama-linux-amd64-mlx.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-linux-amd64-mlx.tar.zst) | 1.0 GiB | `native/linux/x64` |
-| [ollama-linux-amd64-rocm.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-linux-amd64-rocm.tar.zst) | 1.0 GiB | `native/linux/x64` |
-| [ollama-linux-amd64.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-linux-amd64.tar.zst) | 1.6 GiB | `native/linux/x64` |
-| [ollama-linux-arm64-jetpack6.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-linux-arm64-jetpack6.tar.zst) | 276.6 MiB | `native/linux/arm64` |
-| [ollama-linux-arm64.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-linux-arm64.tar.zst) | 1.7 GiB | `native/linux/arm64` |
-| [ollama-windows-amd64-mlx.zip](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-windows-amd64-mlx.zip) | 884.1 MiB | `native/win/x64` |
-| [ollama-windows-amd64-rocm.zip](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-windows-amd64-rocm.zip) | 322.9 MiB | `native/win/x64` |
-| [ollama-windows-amd64.zip](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-windows-amd64.zip) | 1.7 GiB | `native/win/x64` |
-| [ollama-windows-arm64.zip](https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-windows-arm64.zip) | 439.8 MiB | `native/win/arm64` |
-| [Ollama.dmg](https://github.com/ollama/ollama/releases/download/v0.40.24/Ollama.dmg) | 228.0 MiB | `other` |
-| [OllamaSetup.exe](https://github.com/ollama/ollama/releases/download/v0.40.24/OllamaSetup.exe) | 1.9 GiB | `other` |
-| [sha256sum.txt](https://github.com/ollama/ollama/releases/download/v0.40.24/sha256sum.txt) | 1.3 KiB | `other` |
+| [install.ps1](https://github.com/ollama/ollama/releases/download/v0.40.25/install.ps1) | 22.7 KiB | `other` |
+| [install.sh](https://github.com/ollama/ollama/releases/download/v0.40.25/install.sh) | 15.6 KiB | `other` |
+| [ollama-darwin.tgz](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-darwin.tgz) | 186.3 MiB | `native/darwin/x64` |
+| [Ollama-darwin.zip](https://github.com/ollama/ollama/releases/download/v0.40.25/Ollama-darwin.zip) | 227.5 MiB | `native/darwin/x64` |
+| [ollama-linux-amd64-mlx.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-amd64-mlx.tar.zst) | 1.0 GiB | `native/linux/x64` |
+| [ollama-linux-amd64-rocm.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-amd64-rocm.tar.zst) | 1.0 GiB | `native/linux/x64` |
+| [ollama-linux-amd64.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-amd64.tar.zst) | 1.6 GiB | `native/linux/x64` |
+| [ollama-linux-arm64-jetpack6.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-arm64-jetpack6.tar.zst) | 278.6 MiB | `native/linux/arm64` |
+| [ollama-linux-arm64.tar.zst](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-linux-arm64.tar.zst) | 1.7 GiB | `native/linux/arm64` |
+| [ollama-windows-amd64-mlx.zip](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64-mlx.zip) | 884.1 MiB | `native/win/x64` |
+| [ollama-windows-amd64-rocm.zip](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64-rocm.zip) | 327.1 MiB | `native/win/x64` |
+| [ollama-windows-amd64.zip](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64.zip) | 1.7 GiB | `native/win/x64` |
+| [ollama-windows-arm64.zip](https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-arm64.zip) | 444.9 MiB | `native/win/arm64` |
+| [Ollama.dmg](https://github.com/ollama/ollama/releases/download/v0.40.25/Ollama.dmg) | 228.2 MiB | `other` |
+| [OllamaSetup.exe](https://github.com/ollama/ollama/releases/download/v0.40.25/OllamaSetup.exe) | 2.0 GiB | `other` |
+| [sha256sum.txt](https://github.com/ollama/ollama/releases/download/v0.40.25/sha256sum.txt) | 1.3 KiB | `other` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ ollama 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:34:13Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:23:35Z._
