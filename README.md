@@ -38,22 +38,22 @@ Total: **652,677** lines of code across **1667** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 190,788 · **Forks**: 19,723 · **Open issues**: 11,886 · **Contributors**: 633
+- **Stars**: 190,903 · **Forks**: 19,757 · **Open issues**: 11,892 · **Contributors**: 633
 
 ## Totals (cumulative)
 
-- **Releases**: 283 · **Merged PRs**: 3963 · **Open PRs**: 2452 · **Closed issues**: 9080 · **Open issues**: 2806 · **Commits**: 6182
+- **Releases**: 283 · **Merged PRs**: 3963 · **Open PRs**: 2483 · **Closed issues**: 9080 · **Open issues**: 2812 · **Commits**: 6182
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 133 | 463 | 54 | 191 | 161 |
-| last60d | 2026-10-21 | 18 | 210 | 755 | 142 | 284 | 240 |
-| 90d | 2026-09-21 | 29 | 314 | 1023 | 239 | 385 | 360 |
-| last180d | 2026-06-23 | 57 | 564 | 1582 | 585 | 688 | 662 |
-| 360d | 2025-12-25 | 100 | 1111 | 2160 | 1688 | 1281 | 1229 |
-| last720d | 2024-12-30 | 100 | 2067 | 2397 | 4544 | 2065 | 2419 |
+| 30d | 2026-11-21 | 8 | 130 | 488 | 51 | 188 | 147 |
+| last60d | 2026-10-22 | 17 | 201 | 769 | 140 | 289 | 211 |
+| 90d | 2026-09-22 | 29 | 309 | 1044 | 234 | 388 | 344 |
+| last180d | 2026-06-24 | 57 | 564 | 1611 | 581 | 691 | 639 |
+| 360d | 2025-12-26 | 100 | 1111 | 2191 | 1681 | 1287 | 1229 |
+| last720d | 2024-12-31 | 100 | 2067 | 2428 | 4538 | 2070 | 2419 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for ollama lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:23:35Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:47Z._
