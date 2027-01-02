@@ -1,0 +1,219 @@
+about:
+  description: "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+  license: MIT
+  homepage: https://ollama.com
+  head: 400c778
+  archived: false
+  latestVersion: "v0.40.26"
+  latestRelease: "v0.40.26"
+  latestPrerelease: "v0.32.10"
+  collectedAt: 2027-01-02T06:49:54Z
+timeline:
+  created: 2023-06-26
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-24
+  lastRelease: 2026-12-24
+  lastPrerelease: 2026-08-12
+popularity:
+  star: 192187
+  watcher: 1101
+  fork: 20083
+  release: 284
+  contributor: 652
+  pullRequest: 8753
+  issue: 11973
+language:
+  Go: 16875237
+  C: 504443
+  TypeScript: 444895
+  CMake: 115562
+  JavaScript: 92977
+  Objective-C: 79613
+  PowerShell: 63504
+  Shell: 54196
+  CSS: 21601
+  Dockerfile: 16122
+  Inno Setup: 12924
+  Go Template: 8744
+  C++: 7758
+  AppleScript: 1828
+  HTML: 347
+totalBytes: 18299751
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 6
+    mergedPR: 177
+    openPR: 577
+    closedIssue: 39
+    openIssue: 177
+    commit: 250
+  last60d:
+    since: 2026-11-03
+    release: 13
+    mergedPR: 261
+    openPR: 880
+    closedIssue: 117
+    openIssue: 292
+    commit: 336
+  last90d:
+    since: 2026-10-04
+    release: 26
+    mergedPR: 372
+    openPR: 1192
+    closedIssue: 231
+    openIssue: 404
+    commit: 462
+  last180d:
+    since: 2026-07-06
+    release: 55
+    mergedPR: 623
+    openPR: 1767
+    closedIssue: 565
+    openIssue: 716
+    commit: 770
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 1192
+    openPR: 2250
+    closedIssue: 1698
+    openIssue: 1315
+    commit: 1367
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 2147
+    openPR: 2450
+    closedIssue: 4486
+    openIssue: 2104
+    commit: 2556
+total:
+  release: 284
+  mergedPR: 4055
+  openPR: 2501
+  closedIssue: 9121
+  openIssue: 2852
+  commit: 6331
+---
+path: /home/runner/.x-repo/github.com/ollama/ollama
+collectedAt: 2027-01-02T06:50:05Z
+loc:
+  Go:
+    code: 446414
+    comments: 25499
+    blanks: 42376
+    files: 1626
+  Json:
+    code: 134630
+    comments: 0
+    blanks: 0
+    files: 39
+  CHeader:
+    code: 11491
+    comments: 1023
+    blanks: 430
+    files: 40
+  Tsx:
+    code: 8246
+    comments: 738
+    blanks: 360
+    files: 25
+  Yaml:
+    code: 4701
+    comments: 0
+    blanks: 9
+    files: 1
+  C:
+    code: 3532
+    comments: 7
+    blanks: 33
+    files: 4
+  TypeScript:
+    code: 3283
+    comments: 421
+    blanks: 220
+    files: 11
+  Cpp:
+    code: 2920
+    comments: 706
+    blanks: 539
+    files: 3
+  CMake:
+    code: 2313
+    comments: 220
+    blanks: 220
+    files: 13
+  JavaScript:
+    code: 2260
+    comments: 30
+    blanks: 178
+    files: 10
+  ObjectiveC:
+    code: 1641
+    comments: 138
+    blanks: 205
+    files: 5
+  PowerShell:
+    code: 1394
+    comments: 123
+    blanks: 145
+    files: 2
+  Sh:
+    code: 1249
+    comments: 126
+    blanks: 192
+    files: 7
+  Svg:
+    code: 961
+    comments: 2
+    blanks: 0
+    files: 28
+  Css:
+    code: 905
+    comments: 87
+    blanks: 55
+    files: 2
+  Dockerfile:
+    code: 295
+    comments: 30
+    blanks: 46
+    files: 1
+  Python:
+    code: 169
+    comments: 1
+    blanks: 25
+    files: 1
+  Xml:
+    code: 105
+    comments: 0
+    blanks: 0
+    files: 1
+  Sql:
+    code: 102
+    comments: 6
+    blanks: 14
+    files: 2
+  Html:
+    code: 13
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1795
+    blanks: 766
+    files: 21
+  Text:
+    code: 0
+    comments: 99
+    blanks: 23
+    files: 3
+total:
+  code: 627592
+  comments: 31057
+  blanks: 45841
+  files: 1846
+---
+
+---
